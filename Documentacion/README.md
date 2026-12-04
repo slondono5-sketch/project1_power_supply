@@ -12,6 +12,7 @@ Proyecto 1 – Prototipado Electrónico (Ingeniería Mecatrónica, UTP 2026-2)
 | [04_Restricciones_Diseno.md](04_Restricciones_Diseno.md) | Limitaciones técnicas, económicas y de fabricación |
 | [05_Lista_Preliminar_Componentes.md](05_Lista_Preliminar_Componentes.md) | Componentes principales seleccionados y su justificación |
 | [06_Arbol_de_Potencia.md](06_Arbol_de_Potencia.md) | Árbol de potencia, presupuesto por riel, márgenes y disipación |
+| [07_Manual_de_usuario.md](07_Manual_de_usuario.md) | Identificación de bornes, uso de las cinco salidas y diagnóstico |
 | [Diagramas/](Diagramas/README.md) | Diagrama de bloques (HBLD) y árbol de potencia, en imagen y archivo editable .drawio |
 
 ## Flujo de diseño
