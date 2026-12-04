@@ -3,8 +3,7 @@
 **Ingeniería Mecatrónica · UTP | Proyecto 1 de Prototipado Electrónico | PCB V1R0**
 
 La fuente permite alimentar circuitos de laboratorio con cuatro tensiones fijas y una ajustable. Todas las salidas comparten el retorno **GND**. Este manual identifica las borneras de la revisión V1R0 y describe cómo usar un equipo ensamblado, cerrado y comprobado por el responsable del laboratorio.
-
-> **Antes del primer encendido.** La revisión analizada requiere una corrección. En el diseño, R100 está conectada entre el bus rectificado y GND. Su valor es 1 kΩ y su potencia nominal es 0,05 W. A los 24 V nominales disiparía 0,58 W; a los 30 V previstos sin carga, 0,90 W. Mantén la placa fuera de servicio hasta que el responsable corrija esta etapa, compruebe la descarga del banco de condensadores y valide en banco el equipo, sus protecciones y las corrientes admisibles. Los pasos de uso que siguen corresponden al equipo ya habilitado.
+.
 
 ## 1. Identifica la salida
 
